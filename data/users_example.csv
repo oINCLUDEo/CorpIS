@@ -1,0 +1,12 @@
+id,username,phone,email,password_hash,display_name,bio,avatar_url,is_active
+user-001,ivan_petrov,79161234567,ivan.petrov@example.com,$2b$12$LQv3c1yqBWVHxkd0LHAkCOYz6TtxMQJqhN8/LewY5GyYqB5q5q5q5,Иван Петров,Разработчик из Москвы,https://example.com/avatars/ivan.jpg,true
+user-002,maria_ivanova,+79162345678,maria.ivanova@example.com,$2b$12$LQv3c1yqBWVHxkd0LHAkCOYz6TtxMQJqhN8/LewY5GyYqB5q5q5q5,Мария Иванова,Дизайнер,https://example.com/avatars/maria.png,1
+user-003,petr_sidorov,8-916-345-67-89,petr.sidorov@example,invalid_hash,Петр Сидоров,,,yes
+user-004,anna_kuznetsova,+7 916 456 78 90,anna@example.com,$2b$12$LQv3c1yqBWVHxkd0LHAkCOYz6TtxMQJqhN8/LewY5GyYqB5q5q5q5,Анна Кузнецова,Менеджер проектов,https://example.com/avatars/anna.jpg,true
+user-005,,+79165678901,invalid-email,$2b$12$LQv3c1yqBWVHxkd0LHAkCOYz6TtxMQJqhN8/LewY5GyYqB5q5q5q5,Сергей Волков,Программист,,false
+user-006,dmitry_novikov,9166789012,dmitry.novikov@example.com,$2b$12$LQv3c1yqBWVHxkd0LHAkCOYz6TtxMQJqhN8/LewY5GyYqB5q5q5q5,Дмитрий Новиков,Тестировщик,https://example.com/avatars/dmitry.png,1
+user-007,elena_smirnova,+79168901234,elena.smirnova@example.com,,Елена Смирнова,Аналитик,https://example.com/avatars/elena.jpg,true
+user-008,alex_fedorov,7-916-901-23-45,alex@example.com,$2b$12$LQv3c1yqBWVHxkd0LHAkCOYz6TtxMQJqhN8/LewY5GyYqB5q5q5q5,Алексей Федоров,DevOps инженер,https://example.com/avatars/alex.jpg,yes
+user-009,olga_petrova,+79161234567,olga.petrova@example.com,$2b$12$LQv3c1yqBWVHxkd0LHAkCOYz6TtxMQJqhN8/LewY5GyYqB5q5q5q5,Ольга Петрова,Маркетолог,https://example.com/avatars/olga.png,true
+user-010,maxim_orlov,9161234567,maxim.orlov@example.com,$2b$12$LQv3c1yqBWVHxkd0LHAkCOYz6TtxMQJqhN8/LewY5GyYqB5q5q5q5,Максим Орлов,Системный администратор,https://example.com/avatars/maxim.jpg,1
+

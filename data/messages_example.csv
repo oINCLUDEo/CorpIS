@@ -1,0 +1,17 @@
+sender_id,content,message_type,chat_id,channel_id,reply_to_id,is_edited,is_deleted,sent_at
+user-001,Привет! Как дела?,текст,chat-001,,,false,false,2025-01-15 10:30:00
+user-002,Всё отлично, спасибо!,text,chat-001,,msg-001,false,false,2025-01-15 10:31:00
+user-001,Отлично! Отправляю файл,документ,chat-001,,,false,false,2025-01-15 10:32:00
+user-003,Привет всем!,текст,chat-002,,,false,false,2025-01-15 11:00:00
+user-004,Смотрите это фото,изображение,chat-001,,,false,false,2025-01-15 11:15:00
+user-005,Видео конференция,видео,chat-002,,,false,false,2025-01-15 12:00:00
+user-001,Голосовое сообщение,голосовое,chat-001,,,false,false,2025-01-15 12:30:00
+user-002,Стикер,стикер,chat-001,,,false,false,2025-01-15 13:00:00
+user-006,Новости дня,текст,,channel-001,,false,false,2025-01-15 14:00:00
+user-007,Объявление,текст,,channel-001,,false,false,2025-01-15 14:30:00
+user-008,Некорректный тип,unknown_type,chat-001,,,false,false,2025-01-15 15:00:00
+user-009,,текст,chat-001,,,false,false,2025-01-15 15:30:00
+user-010,Сообщение без отправителя,текст,chat-001,,,false,false,2025-01-15 16:00:00
+user-001,Сообщение с обоими ID,текст,chat-001,channel-001,,false,false,2025-01-15 16:30:00
+user-002,Сообщение без чата и канала,текст,,,false,false,2025-01-15 17:00:00
+
